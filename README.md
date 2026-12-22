@@ -1,9 +1,14 @@
-# GST Due-Date ICS Generator
+# GST Due-Date ICS Generator — GSTR-1, GSTR-3B, QRMP & GSTR-9 Calendar for India
 
-Generate a GST deadline calendar (`.ics`) for Indian small businesses — GSTR-1,
-GSTR-3B, QRMP (IFF, PMT-06, 22nd/24th groups) and GSTR-9/9C — and import it into
-Google Calendar, Outlook or Apple Calendar. Free, offline, no sign-up, no data
-leaves your machine.
+Free GST compliance calendar generator for Indian small businesses, accountants
+and CA offices. Generate a GST deadline calendar (`.ics`) — GSTR-1, GSTR-3B,
+QRMP (IFF, PMT-06, 22nd/24th groups) and GSTR-9/9C annual return — and import
+it into Google Calendar, Outlook or Apple Calendar. Free, offline, no sign-up,
+no data leaves your machine.
+
+**Keywords:** GST due dates 2027 · GSTR-1 due date 11th · GSTR-3B due date 20th ·
+QRMP due dates · GSTR-9 due date 31 December · GST calendar download ·
+GST reminder calendar · India GST compliance
 
 ## Quick start
 ```bash
@@ -22,6 +27,9 @@ GSTR-9/9C 31 December. Every event reminds you 3 days early.
 ## Prefer no code?
 Use the free hosted version — GST deadline calendar, due-date pages and calculators,
 no sign-up: https://dhansetuhub.in/gst-deadline-calendar/?utm_source=github&utm_medium=repo&utm_campaign=plan_d_github_gst_ics
+
+GSTR-9 annual return due date (FY 2025-26, 31 December 2026):
+https://dhansetuhub.in/gstr-9-annual-return-due-date/?utm_source=github&utm_medium=repo&utm_campaign=plan_d_github_gst_ics
 
 ## Support
 Questions: support@dhansetuhub.in · Security reports: see SECURITY.md
