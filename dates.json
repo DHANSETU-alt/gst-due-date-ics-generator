@@ -1,0 +1,201 @@
+{
+    "disclaimer": "Recheck on GST portal https://www.gst.gov.in/ for extensions. General information, not tax advice.",
+    "filers": {
+        "monthly": {
+            "label": "Monthly filer",
+            "rules": [
+                {
+                    "day": 11,
+                    "description": "Standard due date for monthly GSTR-1 filing.",
+                    "id": "gstr-1-monthly",
+                    "months": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12
+                    ],
+                    "title": "GSTR-1 due date (monthly)"
+                },
+                {
+                    "day": 20,
+                    "description": "Standard due date for monthly GSTR-3B filing.",
+                    "id": "gstr-3b-monthly",
+                    "months": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12
+                    ],
+                    "title": "GSTR-3B due date (monthly)"
+                },
+                {
+                    "day": 31,
+                    "description": "Standard due date for annual GSTR-9 and GSTR-9C, where applicable.",
+                    "id": "gstr-9-9c",
+                    "months": [
+                        12
+                    ],
+                    "title": "GSTR-9 / GSTR-9C due date"
+                }
+            ]
+        },
+        "qrmp-22": {
+            "label": "QRMP filer (22nd group)",
+            "rules": [
+                {
+                    "day": 13,
+                    "description": "Standard due date for quarterly GSTR-1 filing under QRMP, in the month after the quarter ends.",
+                    "id": "gstr-1-qrmp",
+                    "months": [
+                        1,
+                        4,
+                        7,
+                        10
+                    ],
+                    "title": "GSTR-1 due date (QRMP, quarterly)"
+                },
+                {
+                    "day": 22,
+                    "description": "Standard due date for quarterly GSTR-3B filing under QRMP for the 22nd state group, in the month after the quarter ends.",
+                    "id": "gstr-3b-qrmp-22",
+                    "months": [
+                        1,
+                        4,
+                        7,
+                        10
+                    ],
+                    "title": "GSTR-3B due date (QRMP, 22nd group)"
+                },
+                {
+                    "day": 13,
+                    "description": "Optional Invoice Furnishing Facility (IFF) date for the first two months of each quarter under QRMP.",
+                    "id": "iff-qrmp",
+                    "months": [
+                        2,
+                        3,
+                        5,
+                        6,
+                        8,
+                        9,
+                        11,
+                        12
+                    ],
+                    "title": "IFF due date (QRMP, optional)"
+                },
+                {
+                    "day": 25,
+                    "description": "Standard PMT-06 challan payment date for the first two months of each quarter under QRMP.",
+                    "id": "pmt-06-qrmp",
+                    "months": [
+                        2,
+                        3,
+                        5,
+                        6,
+                        8,
+                        9,
+                        11,
+                        12
+                    ],
+                    "title": "PMT-06 due date (QRMP)"
+                },
+                {
+                    "day": 31,
+                    "description": "Standard due date for annual GSTR-9 and GSTR-9C, where applicable.",
+                    "id": "gstr-9-9c",
+                    "months": [
+                        12
+                    ],
+                    "title": "GSTR-9 / GSTR-9C due date"
+                }
+            ]
+        },
+        "qrmp-24": {
+            "label": "QRMP filer (24th group)",
+            "rules": [
+                {
+                    "day": 13,
+                    "description": "Standard due date for quarterly GSTR-1 filing under QRMP, in the month after the quarter ends.",
+                    "id": "gstr-1-qrmp",
+                    "months": [
+                        1,
+                        4,
+                        7,
+                        10
+                    ],
+                    "title": "GSTR-1 due date (QRMP, quarterly)"
+                },
+                {
+                    "day": 24,
+                    "description": "Standard due date for quarterly GSTR-3B filing under QRMP for the 24th state group, in the month after the quarter ends.",
+                    "id": "gstr-3b-qrmp-24",
+                    "months": [
+                        1,
+                        4,
+                        7,
+                        10
+                    ],
+                    "title": "GSTR-3B due date (QRMP, 24th group)"
+                },
+                {
+                    "day": 13,
+                    "description": "Optional Invoice Furnishing Facility (IFF) date for the first two months of each quarter under QRMP.",
+                    "id": "iff-qrmp",
+                    "months": [
+                        2,
+                        3,
+                        5,
+                        6,
+                        8,
+                        9,
+                        11,
+                        12
+                    ],
+                    "title": "IFF due date (QRMP, optional)"
+                },
+                {
+                    "day": 25,
+                    "description": "Standard PMT-06 challan payment date for the first two months of each quarter under QRMP.",
+                    "id": "pmt-06-qrmp",
+                    "months": [
+                        2,
+                        3,
+                        5,
+                        6,
+                        8,
+                        9,
+                        11,
+                        12
+                    ],
+                    "title": "PMT-06 due date (QRMP)"
+                },
+                {
+                    "day": 31,
+                    "description": "Standard due date for annual GSTR-9 and GSTR-9C, where applicable.",
+                    "id": "gstr-9-9c",
+                    "months": [
+                        12
+                    ],
+                    "title": "GSTR-9 / GSTR-9C due date"
+                }
+            ]
+        }
+    },
+    "reminder_days_before": 3,
+    "version": 1
+}
