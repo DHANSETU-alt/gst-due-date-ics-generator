@@ -26,17 +26,20 @@ GSTR-9/9C 31 December. Every event reminds you 3 days early.
 
 ## Prefer no code?
 Use the free hosted version — GST deadline calendar, due-date pages and calculators,
-no sign-up: https://dhansetuhub.in/gst-deadline-calendar/?utm_source=github&utm_medium=repo&utm_campaign=plan_d_github_gst_ics
+no sign-up: https://dhansetuhub.in/gst-deadline-calendar/?utm_source=github&utm_medium=listing&utm_campaign=gst-deadline_20261226
 
 GSTR-9 annual return due date (FY 2025-26, 31 December 2026):
-https://dhansetuhub.in/gstr-9-annual-return-due-date/?utm_source=github&utm_medium=repo&utm_campaign=plan_d_github_gst_ics
+https://dhansetuhub.in/gstr-9-annual-return-due-date/?utm_source=github&utm_medium=listing&utm_campaign=gst-deadline_20261226
+
+January deadlines: GSTR-1 on the 11th, GSTR-3B on the 20th — full GST due
+dates: https://dhansetuhub.in/gst-due-dates/?utm_source=github&utm_medium=listing&utm_campaign=gst-deadline_20261226
 
 ## Support
 Questions: support@dhansetuhub.in · Security reports: see SECURITY.md
 
 ---
 This tool is free. If it saved you time, you can
-[🍵 Buy me a tea](https://dhansetuhub.in/donate/?utm_source=github&utm_medium=repo&utm_campaign=tea_after_github_gst_ics)
+[🍵 Buy me a tea](https://dhansetuhub.in/donate/?utm_source=github&utm_medium=listing&utm_campaign=tea_after_github_gst_ics)
 — optional, any amount. The tools stay free either way.
 
 MIT licence.
